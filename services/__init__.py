@@ -1,5 +1,6 @@
 from services.masking import MaskingService
 
-masking_service = MaskingService()
+def get_masking_service():
+  return MaskingService()
 
-__all__ = ['masking_service']
+__all__ = ['get_masking_service']
